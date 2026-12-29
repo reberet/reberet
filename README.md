@@ -4,7 +4,7 @@
 
 
 
-`while (true) { stack.overflow(); memory.leak(); }`
+`ATZ > ATE0 > ATL0 > 01 0C`
 
 <div align="left">
   

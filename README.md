@@ -1,4 +1,4 @@
-# soy Renzo
+# renzo
 *Estudio informatica, te miro el auto*
 
 <p align="left"><img src="obd2-gangster.svg" width="200" alt="OBD2"></p>

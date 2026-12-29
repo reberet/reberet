@@ -1,7 +1,7 @@
 # soy Renzo
-*Estudio informatica*
+*Estudio informatica, te miro el auto*
 
-
+<p align="left"><img src="obd2-gangster.svg" width="200" alt="OBD2"></p>
 
 
 `ATZ > ATE0 > ATL0 > 01 0C`
